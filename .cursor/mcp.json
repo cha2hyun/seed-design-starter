@@ -3,7 +3,7 @@
     "seed-docs": {
       "type": "stdio",
       "command": "/bin/sh",
-      "args": ["${workspaceFolder}/.cursor/mcp-node.sh", "@seed-design/docs-mcp@0.7.0"]
+      "args": ["${workspaceFolder}/.cursor/mcp-node.sh", "@seed-design/docs-mcp@0.7.1"]
     }
   }
 }
