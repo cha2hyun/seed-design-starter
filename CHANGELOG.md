@@ -4,6 +4,22 @@
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)를 따르고, 버전은
 [SemVer](https://semver.org/)와 `package.json`을 따릅니다.
 
+## [0.4.7] - 2026-12-01
+
+### Changed
+
+- SEED React·CSS 3.5.0과 Tailwind 테마 3.3.0을 적용하고 토큰 목록과 오프라인 문서를 갱신했습니다.
+- 개발 환경을 Node 22.23.5와 pnpm 12.25.1로 갱신했습니다. Vite 8.4.0, Vitest 5.1.2,
+  Playwright 1.65.1과 jest-dom 8.0.0을 적용했습니다.
+- 네이티브 `tsc` 7.0.2와 플러그인용 TypeScript 6 API를 유지하고, Steiger에서 사용하는
+  tsconfck에는 호환되는 TypeScript 5를 연결했습니다.
+
+### Fixed
+
+- Windows에서 배치 파일 실행 시 발생하는 명령 주입 취약점을 해결하기 위해
+  `cross-spawn`을 7.1.2로 갱신했습니다. [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
+- 반응형 계정 메뉴에서 Escape를 빠르게 눌러도 메뉴를 연 버튼으로 키보드 포커스가 돌아옵니다.
+
 ## [0.4.6] - 2026-11-14
 
 대기 중이던 나머지 의존성을 함께 갱신하고 번역·테스트 환경의 새 메이저 버전과

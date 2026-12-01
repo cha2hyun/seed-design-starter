@@ -15,7 +15,7 @@ missing from Cursor's MCP list, run the shim by hand before suspecting anything 
 
 ```bash
 env -i HOME="$HOME" PATH=/usr/bin:/bin:/usr/sbin:/sbin \
-  /bin/sh .cursor/mcp-node.sh @seed-design/docs-mcp@0.7.0
+  /bin/sh .cursor/mcp-node.sh @seed-design/docs-mcp@0.7.1
 ```
 
 SEED ships several packages that version independently and rename tokens between majors. Recall is

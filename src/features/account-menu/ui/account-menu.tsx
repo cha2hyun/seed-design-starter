@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 import { useLinkProps, useNavigate } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
@@ -13,6 +13,7 @@ import {
   MenuItem,
   MenuLinkItem,
   MenuRoot,
+  type MenuRootProps,
   MenuTrigger,
 } from "seed-design/ui/menu";
 import { Snackbar, useSnackbarAdapter } from "seed-design/ui/snackbar";
@@ -35,12 +36,17 @@ export function AccountMenu({ location, onOpenChange }: AccountMenuProps) {
   const snackbar = useSnackbarAdapter();
   const inSidebar = location === "sidebar";
   const [menuOpen, setMenuOpen] = useState(false);
+  const triggerRef = useRef<HTMLButtonElement>(null);
   const profileLinkProps = useLinkProps({ to: "/profile" });
   const loginLinkProps = useLinkProps({ to: "/login" });
-  const handleOpenChange = useCallback(
-    (open: boolean) => {
+  const handleOpenChange = useCallback<NonNullable<MenuRootProps["onOpenChange"]>>(
+    (open, details) => {
       setMenuOpen(open);
       onOpenChange?.(open);
+      if (details?.reason === "escapeKeyDown") {
+        // The menu can still have an initial focus update queued when Escape closes it.
+        requestAnimationFrame(() => triggerRef.current?.focus({ preventScroll: true }));
+      }
     },
     [onOpenChange],
   );
@@ -88,7 +94,7 @@ export function AccountMenu({ location, onOpenChange }: AccountMenuProps) {
     >
       {inSidebar ? (
         <List>
-          <MenuTrigger asChild>
+          <MenuTrigger asChild ref={triggerRef}>
             <ListButtonItem
               title={name}
               detail={<span className="hidden xl:block">{email}</span>}
@@ -106,7 +112,7 @@ export function AccountMenu({ location, onOpenChange }: AccountMenuProps) {
           </MenuTrigger>
         </List>
       ) : (
-        <MenuTrigger asChild>
+        <MenuTrigger asChild ref={triggerRef}>
           <ActionButton
             type="button"
             size="xsmall"
