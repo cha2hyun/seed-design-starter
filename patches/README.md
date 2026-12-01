@@ -2,14 +2,15 @@
 
 ## `minimatch` security override
 
-`pnpm-workspace.yaml` routes the installed `minimatch` versions (9.0.9 and 10.2.6) to 11.0.1 to fix
+`pnpm-workspace.yaml` routes legacy `minimatch` versions (9.0.9 and 10.2.6) to 11.0.9 to fix
 [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249), which can amplify
 glob patterns during optimization. Upstream has not published a fixed 9.x or 10.x version.
 
 Version 11 removes `makeRe`, the `AST` export, and regex-based internals. The installed consumers
 (ESLint, `@eslint/config-array`, `@typescript-eslint/typescript-estree`, `@ts-morph/common`, and
 the Prettier import sorter) use `minimatch()` or `Minimatch.match()`, including partial matches;
-they do not use those removed APIs. Node 22, 24, and 26 remain supported.
+they do not use those removed APIs. Only `@ts-morph/common` still needs the override.
+Node 22, 24, and 26 remain supported.
 
 `pnpm test scripts/minimatch-security.test.ts` checks the installed package through each consumer
 path, normal glob behavior, partial matches, and bounded optimization of adversarial input.

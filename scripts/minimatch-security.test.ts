@@ -36,8 +36,10 @@ describe("minimatch amplification regression (GHSA-g3hv-75wg-m249)", () => {
 
         const optimizationLevel = 2;
         const pattern = Array(30).fill('**/../a/b').join('/');
-        const bounded = new Minimatch(pattern, { optimizationLevel, braceExpandMax: 64 });
-        assert.equal(bounded.set.length, 64);
+        assert.throws(
+          () => new Minimatch(pattern, { optimizationLevel, braceExpandMax: 64 }),
+          { name: 'RangeError', message: /too many patterns/ },
+        );
         const small = new Minimatch('**/../a/b/**/../c/d', { optimizationLevel });
         assert.equal(small.match('../a/b/../c/d'), true);
         assert.equal(small.match('x/a/b/y/c/d'), true);

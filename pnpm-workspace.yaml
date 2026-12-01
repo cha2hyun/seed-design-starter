@@ -10,7 +10,13 @@ allowBuilds:
 
 overrides:
   # GHSA-g3hv-75wg-m249; consumers use APIs retained by v11 (see patches/README.md).
-  minimatch@9.0.9: 11.0.1
-  minimatch@10.2.6: 11.0.1
+  minimatch@9.0.9: 11.0.9
+  minimatch@10.2.6: 11.0.9
 patchedDependencies:
   braces@3.0.3: patches/braces@3.0.3.patch
+
+packageExtensions:
+  # Provide the TypeScript 5 peer required by the Steiger plugin's tsconfck dependency.
+  "@feature-sliced/steiger-plugin@0.8.2":
+    dependencies:
+      typescript: ^5.9.3
