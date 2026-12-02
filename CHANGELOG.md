@@ -4,6 +4,15 @@
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)를 따르고, 버전은
 [SemVer](https://semver.org/)와 `package.json`을 따릅니다.
 
+## [0.4.8] - 2026-12-02
+
+### Changed
+
+- 24시간 배포 대기 기간을 지난 lucide-react 1.85.0, minimatch 11.0.10,
+  electron-to-chromium 1.5.496, enhanced-resolve 5.27.1, isbot 5.2.5를 적용했습니다.
+- TanStack Router 경로의 seroval을 1.8.3으로, Clack 1.x 경로의 sisteransi를 2.0.1로
+  갱신했습니다. Solid와 Clack 0.x가 요구하는 기존 버전도 잠금 파일에 함께 유지합니다.
+
 ## [0.4.7] - 2026-12-01
 
 ### Changed
