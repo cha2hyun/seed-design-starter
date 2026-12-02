@@ -10,8 +10,8 @@ allowBuilds:
 
 overrides:
   # GHSA-g3hv-75wg-m249; consumers use APIs retained by v11 (see patches/README.md).
-  minimatch@9.0.9: 11.0.9
-  minimatch@10.2.6: 11.0.9
+  minimatch@9.0.9: 11.0.10
+  minimatch@10.2.6: 11.0.10
 patchedDependencies:
   braces@3.0.3: patches/braces@3.0.3.patch
 
