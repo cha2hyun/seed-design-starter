@@ -2,7 +2,7 @@
 
 ## `minimatch` security override
 
-`pnpm-workspace.yaml` routes legacy `minimatch` versions (9.0.9 and 10.2.6) to 11.0.9 to fix
+`pnpm-workspace.yaml` routes legacy `minimatch` versions (9.0.9 and 10.2.6) to 11.0.10 to fix
 [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249), which can amplify
 glob patterns during optimization. Upstream has not published a fixed 9.x or 10.x version.
 
