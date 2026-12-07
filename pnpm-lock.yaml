@@ -18,11 +18,11 @@ importers:
   .:
     dependencies:
       '@seed-design/css':
-        specifier: ^3.5.0
-        version: 3.5.0
+        specifier: ^3.6.0
+        version: 3.6.0
       '@seed-design/react':
-        specifier: ^3.5.0
-        version: 3.5.0(@seed-design/css@3.5.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(embla-carousel@8.6.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^3.6.0
+        version: 3.6.0(@seed-design/css@3.6.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(embla-carousel@8.6.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-query':
         specifier: ^5.108.4
         version: 5.108.4(@types/react@19.3.3)(react@19.3.1)
@@ -77,10 +77,10 @@ importers:
         version: 1.7.4(@typescript/typescript6@6.0.2)(supports-color@7.2.0)
       '@seed-design/tailwind4-theme':
         specifier: ^3.3.0
-        version: 3.3.0(@seed-design/css@3.5.0)(tailwindcss@4.3.5)
+        version: 3.3.0(@seed-design/css@3.6.0)(tailwindcss@4.3.5)
       '@seed-design/vite-plugin':
         specifier: ^2.1.1
-        version: 2.1.1(@seed-design/css@3.5.0)(vite@8.4.0(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+        version: 2.1.1(@seed-design/css@3.6.0)(vite@8.4.0(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.0(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -1104,8 +1104,8 @@ packages:
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  '@seed-design/css@3.5.0':
-    resolution: {integrity: sha512-e3LDtX26E9sNLJJQ8gHgx8znqa6ycy4qKAee7Gia5WOn+Ik8pM7ApE0I6jEhSQztB0PvmsQ8EL5TD14Ffd9g4A==}
+  '@seed-design/css@3.6.0':
+    resolution: {integrity: sha512-EvPbycxwb+K8UgX67CNhIeU62JOSYv6PBSI34Tz7QQOJpPug62JEL8ilEB6qVluIkJaL7AoKZ5kHMRcEVthrTw==}
 
   '@seed-design/dom-utils@2.1.0':
     resolution: {integrity: sha512-nbghUGIT02bKMD4JsTSjU8RamUlOVSZkWy/iK7I56B/zQu8ZN4aLtQCxmg51e/oog2p1aTikNww1WUJMTYstJA==}
@@ -1372,10 +1372,10 @@ packages:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
 
-  '@seed-design/react@3.5.0':
-    resolution: {integrity: sha512-Io5eLahcs9KIV+ATwDdaFOpwUg7B5LvjMaBIKdSURSw6G5bgObIFowNr1MHhmswvHzcPRtNtJKPJQp/hQy2upg==}
+  '@seed-design/react@3.6.0':
+    resolution: {integrity: sha512-uMYJ7uJYjfK0y02ThoRTKgTsEEUXuCmUb0Gaw4ao/lJStor2ukRuagjHcdJzoymkHf1LxQL4wHXrG9UlRrTcsw==}
     peerDependencies:
-      '@seed-design/css': ^3.5.0
+      '@seed-design/css': ^3.6.0
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
 
@@ -4794,7 +4794,7 @@ snapshots:
       - supports-color
       - typescript
 
-  '@seed-design/css@3.5.0': {}
+  '@seed-design/css@3.6.0': {}
 
   '@seed-design/dom-utils@2.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
@@ -5103,11 +5103,11 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@seed-design/react-scale-feedback@2.0.0(@seed-design/css@3.5.0)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@seed-design/react-scale-feedback@2.0.0(@seed-design/css@3.6.0)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-compose-refs': 1.1.5(@types/react@19.3.3)(react@19.3.1)
       '@radix-ui/react-slot': 1.5.0(@types/react@19.3.3)(react@19.3.1)
-      '@seed-design/css': 3.5.0
+      '@seed-design/css': 3.6.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -5286,13 +5286,13 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@seed-design/react@3.5.0(@seed-design/css@3.5.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(embla-carousel@8.6.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@seed-design/react@3.6.0(@seed-design/css@3.6.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(embla-carousel@8.6.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-compose-refs': 1.1.5(@types/react@19.3.3)(react@19.3.1)
       '@radix-ui/react-slot': 1.5.0(@types/react@19.3.3)(react@19.3.1)
       '@radix-ui/react-use-controllable-state': 1.3.0(@types/react@19.3.3)(react@19.3.1)
       '@radix-ui/react-use-layout-effect': 1.1.4(@types/react@19.3.3)(react@19.3.1)
-      '@seed-design/css': 3.5.0
+      '@seed-design/css': 3.6.0
       '@seed-design/dom-utils': 2.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@seed-design/react-accordion': 1.0.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@seed-design/react-attachment-display': 1.0.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -5317,7 +5317,7 @@ snapshots:
       '@seed-design/react-pull-to-refresh': 2.1.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@seed-design/react-quantity-picker': 1.0.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@seed-design/react-radio-group': 2.0.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@seed-design/react-scale-feedback': 2.0.0(@seed-design/css@3.5.0)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@seed-design/react-scale-feedback': 2.0.0(@seed-design/css@3.6.0)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@seed-design/react-segmented-control': 2.0.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@seed-design/react-segmented-text-input': 1.0.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@seed-design/react-select': 1.0.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -5340,15 +5340,15 @@ snapshots:
       - '@types/react-dom'
       - embla-carousel
 
-  '@seed-design/tailwind4-theme@3.3.0(@seed-design/css@3.5.0)(tailwindcss@4.3.5)':
+  '@seed-design/tailwind4-theme@3.3.0(@seed-design/css@3.6.0)(tailwindcss@4.3.5)':
     dependencies:
       tailwindcss: 4.3.5
     optionalDependencies:
-      '@seed-design/css': 3.5.0
+      '@seed-design/css': 3.6.0
 
-  '@seed-design/vite-plugin@2.1.1(@seed-design/css@3.5.0)(vite@8.4.0(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
+  '@seed-design/vite-plugin@2.1.1(@seed-design/css@3.6.0)(vite@8.4.0(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
-      '@seed-design/css': 3.5.0
+      '@seed-design/css': 3.6.0
       vite: 8.4.0(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
 
   '@simple-libs/child-process-utils@2.0.0':
