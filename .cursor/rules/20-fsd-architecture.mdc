@@ -24,8 +24,10 @@ any segment may be imported directly. Every other layer is split into slices, an
 reachable through its `index.ts`.
 
 ```ts
-import { ProductCard } from "@/entities/product";              // correct
-import { ProductCard } from "@/entities/product/ui/product-card"; // ESLint error
+// correct
+import { ProductCard } from "@/entities/product";
+// ESLint error
+import { ProductCard } from "@/entities/product/ui/product-card";
 ```
 
 ## Inside a slice
