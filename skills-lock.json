@@ -1,11 +1,12 @@
 {
-  "version": 1,
   "skills": {
     "seed-design": {
-      "source": "daangn/seed-design",
-      "sourceType": "github",
+      "commit": "99ea1603be25c857c9673fa78249330d33d7fa2a",
+      "computedHash": "9ee158c2eb8939262488107cf9f7bdf46aad2fda0e44a7e305352827c9b89c2f",
       "skillPath": "skills/seed-design/SKILL.md",
-      "computedHash": "7d4c0639954600d51a53f5919545800b8b60eac8c059b011c8e54863c30af479"
+      "source": "daangn/seed-design",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

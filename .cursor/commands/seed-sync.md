@@ -11,8 +11,9 @@ Bring the repository up to date with the latest SEED release.
    `list_docs({ section: "react", category: "updates" })` then `get_doc` for each version being
    crossed — and summarise anything that renames a token, changes a component's props, or removes
    an export.
-4. Upgrade with `pnpm add`, keeping `@seed-design/css` and `@seed-design/tailwind4-theme` on the
-   same minor — they are peers.
+4. Check the CSS peer ranges declared by the target `@seed-design/react` and
+   `@seed-design/tailwind4-theme` versions. Choose a CSS version that satisfies both, then upgrade
+   with `pnpm add`.
 5. Run `pnpm seed:sync` to regenerate `.seed/tokens.json`, the generated token rule and the cached
    docs.
 6. Run `pnpm seed:compat`. If a snippet is out of date, re-add it with
