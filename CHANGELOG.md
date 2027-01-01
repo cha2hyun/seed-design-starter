@@ -4,6 +4,36 @@
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)를 따르고, 버전은
 [SemVer](https://semver.org/)와 `package.json`을 따릅니다.
 
+## [0.4.9] - 2027-01-01
+
+12월·1월 누적 의존성·보안·SEED 툴링 유지보수 변경을 반영한 패치 릴리스입니다.
+기존 지원 런타임과 화면 동작을 유지하는 유지보수 변경으로 patch를 올렸습니다.
+
+### Changed
+
+- SEED CSS 3.7.1·React 3.6.2를 적용하고 토큰 카탈로그·생성 룰·오프라인 문서 및 공식
+  `seed-design` 스킬을 동기화했습니다.
+- 개발·CI 환경을 Node 22.24.0(`.nvmrc`), pnpm 12.31.0(`package.json`·`README.md`),
+  `actions/setup-node` v7.2.0(커밋 SHA 고정)으로 갱신했습니다.
+- TanStack Query 5.109.0·Router 1.172.1·Devtools, `i18next` 27.2.17, `react-i18next` 18.0.5,
+  `lucide-react` 1.97.0, `zustand` 5.1.1을 갱신했습니다.
+- Vite 8.4.6, `@vitejs/plugin-react` 6.4.0, Playwright 1.66.1, `jsdom` 31.3.0, ESLint 10.17.0,
+  `typescript-eslint` 8.79.0, Prettier 3.10.3, `@trivago/prettier-plugin-sort-imports` 7.0.0,
+  `tsx` 4.23.18, `typescript-native` 7.1.2를 적용했습니다.
+- `steiger` 0.11.1과 `@feature-sliced/steiger-plugin` 0.10.0을 갱신하고 `pnpm-workspace.yaml`의
+  `packageExtensions` 키를 동기화했습니다. `@types/node` 22.x와 TypeScript 6.0.x API 호환성은
+  유지합니다.
+
+### Security
+
+- 24시간 배포 대기 정책을 준수하며 `minimatch` 보안 오버라이드를 11.0.31로,
+  `@isaacs/nonrecursive-glob-match`를 1.1.14로 갱신했습니다.
+  ([GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249))
+- TanStack Router 경로의 `seroval` 1.9.12·`seroval-plugins` 1.9.4(`solid-js`용 1.6.12 유지)와
+  `js-yaml` 5.6.2를 적용했습니다.
+- `braces@3.0.3` 방어 패치와 보안 회귀 검사를 유지하고 개발 의존성을 포함한 보안 감사 경고
+  0건을 확인했습니다.
+
 ## [0.4.8] - 2026-12-02
 
 ### Changed
