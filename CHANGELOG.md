@@ -4,6 +4,30 @@
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)를 따르고, 버전은
 [SemVer](https://semver.org/)와 `package.json`을 따릅니다.
 
+## [0.4.10] - 2027-01-02
+
+24시간 배포 대기 기간이 지난 보안·의존성 업데이트를 반영한 패치 릴리스입니다.
+기존 지원 런타임과 화면 동작을 유지하는 유지보수 변경으로 patch를 올렸습니다.
+
+### Changed
+
+- `lucide-react` 1.98.0과 24시간 배포 대기 조건을 충족하는 전이 의존성(`@tanstack/solid-virtual`
+  3.14.7, `@tanstack/virtual-core` 3.22.5, `electron-to-chromium` 1.5.518, `ignore` 7.0.19,
+  `lru-cache` 11.6.9, `node-releases` 2.0.72)을 갱신했습니다.
+- `@types/node` 22.x와 TypeScript 6.0.x / `typescript-native` 7.1.2 호환성은 유지합니다.
+
+### Security
+
+- 24시간 배포 대기 정책을 준수하며 TanStack Router 경로의 `seroval`을 1.9.13으로
+  갱신했습니다(`solid-js`용 1.6.12 유지).
+  ([GHSA-92vp-wvf4-2vcc](https://github.com/advisories/GHSA-92vp-wvf4-2vcc),
+  [GHSA-3hrr-qh9p-7pq9](https://github.com/advisories/GHSA-3hrr-qh9p-7pq9))
+- `minimatch` 보안 오버라이드를 11.0.33으로, `@isaacs/nonrecursive-glob-match`를 1.1.15로
+  갱신했습니다.
+  ([GHSA-58cg-cf7x-xrp8](https://github.com/advisories/GHSA-58cg-cf7x-xrp8))
+- `braces@3.0.3` 방어 패치와 보안 회귀 검사를 유지하고 개발 의존성을 포함한 보안 감사 경고
+  0건을 확인했습니다.
+
 ## [0.4.9] - 2027-01-01
 
 12월·1월 누적 의존성·보안·SEED 툴링 유지보수 변경을 반영한 패치 릴리스입니다.
